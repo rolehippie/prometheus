@@ -1,5 +1,24 @@
 # Changelog
 
+## [6.1.0](https://github.com/rolehippie/prometheus/compare/v6.0.0...v6.1.0) (2026-12-07)
+
+* automated release update [skip ci] ([470e3d8](https://github.com/rolehippie/prometheus/commit/470e3d82d82e3be3a97a014eb278d011b7c25cd6))
+
+### Features
+
+* extend arch detection list to all available values ([1de9cb7](https://github.com/rolehippie/prometheus/commit/1de9cb7ffb72a26a123f93685642ad324603ec3e))
+
+### Dependencies
+
+* **minor:** update dependency community.general to >=14.1.0,<14.2.0 ([#192](https://github.com/rolehippie/prometheus/issues/192)) ([8a34a87](https://github.com/rolehippie/prometheus/commit/8a34a879d6f83f12634f49bd5e233524a593f452))
+* **mise:** update dependency pipx:ansible-core to v2.22.1 ([#191](https://github.com/rolehippie/prometheus/issues/191)) ([69763df](https://github.com/rolehippie/prometheus/commit/69763df2185055ac860406cadce9d511e599f8eb))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.5 ([#187](https://github.com/rolehippie/prometheus/issues/187)) ([a16c697](https://github.com/rolehippie/prometheus/commit/a16c6977c30d85f4000f69e03f417607c1277799))
+* **mise:** update dependency pipx:ansible-lint to v26.11.1 ([#188](https://github.com/rolehippie/prometheus/issues/188)) ([49eb2ae](https://github.com/rolehippie/prometheus/commit/49eb2ae25d5524af48ad72c32bedc6c549dbfca0))
+* **mise:** update dependency pipx:molecule to v26.11.1 ([#189](https://github.com/rolehippie/prometheus/issues/189)) ([caf7bad](https://github.com/rolehippie/prometheus/commit/caf7bad71f453a7e7677d7c30c7379ec4da24677))
+* **mise:** update dependency pipx:molecule to v26.12.0 ([#194](https://github.com/rolehippie/prometheus/issues/194)) ([e4a8506](https://github.com/rolehippie/prometheus/commit/e4a85063afd5d7072f19c8be0fa0482b0f719daa))
+* **mise:** update dependency prek to v0.5.12 ([#190](https://github.com/rolehippie/prometheus/issues/190)) ([3457f5e](https://github.com/rolehippie/prometheus/commit/3457f5e157a24c77cbb55fa813acb3ea24dc6d6a))
+* **mise:** update dependency prek to v0.6.0 ([#193](https://github.com/rolehippie/prometheus/issues/193)) ([aae36aa](https://github.com/rolehippie/prometheus/commit/aae36aa7d12d5cdb9b53382276e1f216c4204040))
+
 ## [6.0.0](https://github.com/rolehippie/prometheus/compare/v5.13.1...v6.0.0) (2026-11-23)
 
 * automated readme update [skip ci] ([d0e77b1](https://github.com/rolehippie/prometheus/commit/d0e77b1a95962f60b2678d67a6ba164cdd4395d6))
